@@ -5,29 +5,7 @@ html,body{height:100%;overflow:hidden;overscroll-behavior:none}
 html{--vh:1vh;-webkit-text-size-adjust:100%;-webkit-tap-highlight-color:transparent}
 @supports(height:1dvh){html{--vh:1dvh}}
 body{font-family:"Segoe UI",Roboto,Arial,sans-serif;color:#fff;background:linear-gradient(0deg,#e87d7d 0%,#11a4ff 100%);touch-action:manipulation;-webkit-user-select:none;user-select:none}
-.stage{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;transition:opacity 1s}
-#quiz{flex-direction:column;z-index:2}
-#hint{position:absolute;top:calc(env(safe-area-inset-top,0px) + 16px);left:0;right:0;padding:0 18px;text-align:center;font-size:16px;line-height:1.3;z-index:5;text-shadow:0 1px 4px rgba(0,0,0,.4);transition:opacity .6s}
-#heart{position:relative;--w:min(100vw,520px,calc(var(--vh)*70));width:var(--w);height:var(--w);font-size:calc(var(--w)/23)}
-#hbg{position:absolute;inset:0;transform:scale(var(--s,1));will-change:transform;transition:transform .9s cubic-bezier(.34,1.56,.64,1)}
-#hbg svg{width:100%;height:100%;overflow:visible;will-change:transform;animation:beat 1.3s ease-in-out infinite}
-@keyframes beat{0%,100%{transform:scale(1)}15%{transform:scale(1.05)}30%{transform:scale(1)}45%{transform:scale(1.04)}}
-#qbox{position:absolute;left:19%;right:19%;top:21%;height:54%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.55em;text-align:center;z-index:3;transition:opacity .35s}
-#q{font-size:1.02em;line-height:1.25;font-weight:700;text-shadow:0 1px 3px rgba(80,0,30,.4)}
-#opts{display:flex;flex-direction:column;gap:.4em;align-items:center}
-#opts button{min-width:8.6em;min-height:2.6em;padding:.5em 1em;border:none;border-radius:2em;background:rgba(255,255,255,.95);color:#c0143c;font-size:.95em;font-weight:700;font-family:inherit;cursor:pointer;transition:transform .2s,background .2s;touch-action:manipulation}
-@media(hover:hover){#opts button:hover{transform:scale(1.06)}}
-#opts button.ok{background:#16a34a;color:#fff;transform:scale(1.1)}
-#opts button.no{background:#3a2230;color:#fff;animation:shake .45s}
-@keyframes shake{0%,100%{transform:translateX(0)}20%,60%{transform:translateX(-6px)}40%,80%{transform:translateX(6px)}}
-#msg{position:absolute;left:0;right:0;bottom:calc(env(safe-area-inset-bottom,0px) + 46px);text-align:center;font-size:16px;font-weight:600;z-index:5;min-height:1.3em;text-shadow:0 1px 4px rgba(0,0,0,.4)}
-#dots{position:absolute;bottom:calc(env(safe-area-inset-bottom,0px) + 20px);display:flex;gap:10px;z-index:5}
-#dots i{width:12px;height:12px;border-radius:50%;border:2px solid #fff;transition:background .4s,transform .4s}
-#dots i.on{background:#fff;transform:scale(1.25)}
-.fl{position:absolute;left:50%;top:45%;font-size:1.6em;z-index:4;pointer-events:none;animation:fly 1.2s ease-out forwards}
-@keyframes fly{0%{transform:translate(-50%,-50%) scale(.4);opacity:1}100%{transform:translate(calc(-50% + var(--x)),calc(-50% + var(--y))) scale(1.2);opacity:0}}
-#gift{z-index:1;opacity:0;visibility:hidden}
-#gift.show{opacity:1;visibility:visible}
+.stage{position:fixed;inset:0;display:flex;align-items:center;justify-content:center}
 .text{position:absolute;top:0;left:0;right:0;padding:calc(env(safe-area-inset-top,0px) + 18px) 16px 0;text-align:center}
 .text h1{font-size:clamp(22px,6vw,32px);line-height:1.2}
 #envelope{position:absolute;top:calc(var(--vh)*50 - 200px);left:calc(50vw - 150px);width:300px;height:300px;
