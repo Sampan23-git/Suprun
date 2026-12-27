@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#e87d7d">
+<title>Для Жені 💖</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="quiz" class="stage">
+  <div id="hint">Женю, відповідай на питання — і відкриється твій подарунок 💖</div>
+  <div id="heart">
+    <div id="hbg">
+      <svg viewBox="0 0 100 90" preserveAspectRatio="none" aria-hidden="true">
+        <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff4d7d"/><stop offset="1" stop-color="#c8103f"/></linearGradient></defs>
+        <path fill="url(#g)" d="M50 88C20 62 2 44 2 26 2 12 13 3 26 3 36 3 45 9 50 18 55 9 64 3 74 3 87 3 98 12 98 26 98 44 80 62 50 88Z"/>
+      </svg>
+    </div>
+    <div id="qbox"><h2 id="q"></h2><div id="opts"></div></div>
+  </div>
+  <div id="msg"></div>
+  <div id="dots"><i></i><i></i><i></i><i></i><i></i></div>
+</div>
+
+<div id="gift" class="stage">
+  <div class="text">
+    <h1>Гей, киця! Послухай, це для тебе 💖</h1>
+  </div>
+  <div id="envelope">
+    <div id="back">
+      <svg xmlns="http://www.w3.org/2000/svg" height="300" width="300"><polygon points="0,100 300,100 300,300 0,300" style="fill:#4a274a;stroke:none"/></svg>
+    </div>
+    <div id="front">
+      <svg xmlns="http://www.w3.org/2000/svg" height="300" width="300"><polygon points="0,100 150,200 300,100 300,300 0,300" style="fill:#2abad0;stroke:#fff;stroke-width:3"/></svg>
+    </div>
+    <div id="top">
+      <svg xmlns="http://www.w3.org/2000/svg" height="300" width="300">
+        <polygon points="0,100 150,200 300,100" style="fill:#2abad0;stroke:#fff;stroke-width:2">
+          <animate id="opentop" attributeName="points" dur="0.5s" fill="freeze" begin="indefinite" from="0,100 150,200 300,100" to="0,100 150,0 300,100"/>
+        </polygon>
+      </svg>
+    </div>
+    <div id="letter">
+      <h1>Моїй <span>Киці</span> 💖</h1>
+      <p>Женю, ти — та, про кого я мріяв усе життя, тож дозволь мені розповісти про своє щире кохання. Ти — найцінніше, що є в моєму житті. Ти полонила моє серце й заволоділа моїми думками своєю чарівною присутністю, і я постійно думаю лише про тебе. Наші спогади ще тільки будуть будуватися, але я вже щасливий. Цей місяць прекрасний в всьоиу. Кожна хвилина, проведена з тобою, — найчарівніша й найщасливіша в моєму житті.</p>
+      <p>Вибач за такий слабенький подарунок і за ці дурненькі питання, але все ж таки минув тільки місяць з того моменту, як ми дізналися про почуття одне одного. Через відстань це поки все, що я можу для тебе зробити. Та і так получилось що цей день припав на Новий рік, тому Вітаю тебе з новим Роком! Надіюсь в цьому році ми зустрінемось і збережемо наші стосунки до кінця життя...</p>
+      <p>Користуючись нагодою, я хочу запитати: чи станеш ти моєю супутницею на все життя? Цей лист — знак моєї любові до тебе.</p>
+      <p class="sig">Назавжди твій 💖</p>
+    </div>
+    <button onclick="openUp()">Відкрий</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
